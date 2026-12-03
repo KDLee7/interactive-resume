@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kim Lee’s résumé and technical support portfolio.">
+<title>Kim Lee | Technical Support & Project Coordination</title>
+<link rel="stylesheet" href="styles.css">
+<script src="query-results.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#main"><span aria-hidden="true">KL</span> Kim Lee</a>
+<nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#sql">SQL demo</a></nav>
+<button id="print" class="outline" type="button">Print résumé</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+<div><p class="eyebrow">Technical support · Project coordination</p>
+<h1>Kim Lee<span>.</span></h1>
+<p class="intro"><p class="intro">I’m a technical support specialist with experience troubleshooting healthcare software. I investigate issues, document what I find, and guide users through the next steps.</p>
+<a class="primary" href="#sql">Explore the SQL demo</a></div>
+<aside class="profile"><h2>Professional background</h2><dl>
+<div><dt>Location</dt><dd>Pensacola, Florida</dd></div>
+<div><dt>Industry</dt><dd>Healthcare software</dd></div>
+<div><dt>Education</dt><dd>BAS, Technology Management</dd><dd>Associates of Arts</dd></div>
+</dl></aside>
+</div></section>
+<div class="wrap content">
+<section id="experience">
+<p class="eyebrow">Work history</p><h2>Experience</h2>
+<div class="jobs">
+<details open><summary><span><strong>Application Support Specialist II</strong><small>DAS Health</small></span><span class="dates">Mar–Jul 2026 · Nov 2020–Mar 2025</span></summary>
+<ul><li>Supported medical practice software and investigated issues involving billing and clearinghouse workflows.</li><li>Helped users troubleshoot eligibility, authorizations, and claim denials.</li><li>Used remote support tools and documented troubleshooting steps and procedures.</li><li>Led monthly training sessions for clients on billing workflows within their practice management software</li><li>Investigated application, configuration, billing, clearinghouse, and user access issues; used basic SQL queries to investigate Advantage database records</li><li>Documented troubleshooting and resolutions, coordinated escalations, and followed up with clients and technical teams.</li><li>Created SOPs and knowledge articles for internal teams</li></ul></details>
+<details><summary><span><strong>Project Coordinator</strong><small>DAS Health</small></span><span class="dates">Mar 2025–Mar 2026</span></summary>
+<ul><li>Tracked project tasks and follow-ups and helped keep stakeholders informed.</li><li>Translated sales orders into ConnectWise projects, documenting scope, milestones, dependencies, and resources needed.</li><li>Coordinated intake for Windows 10 end-of-life upgrades and firewall replacements; tracked equipment and deployed readiness.</li><li>Maintained project records and status updates, clarified missing information, and coordinated handoffs across sales, engineering, and implementation teams.</li><li>Contributed to the Triage Process Improvement Team and mentored a Project Analyst on project setup standards.</li><li>Used Microsoft Teams, Outlook, and Excel to organize updates and documentation.</li></ul></details>
+</div></section>
+<section id="skills"><h2>Skills &amp; education</h2>
+<div class="cards">
+<article><h3>Application Support</h3><p>Remote troubleshooting, MFA support, and client tratining.</p><p><strong>Platforms supported: </strong>Medisoft, Aprima, Lytec, and Athenahealth.</p></article>
+<article><h3>Data &amp; Web</h3><p><strong>Web Development:</strong> Built websites for clients through side projects. </p><p><strong>Data Skills: </strong> Basic SQL queries and Excel pivot tables. </p><p><strong>Code Editor: </strong>Visual Studio Code.</p><p><strong>Coursework:</strong>HTML, CSS, SQL, and Java at Gulf Coast State College. HTML, CSS, JavaScript, SQL, and Python through Codecademy.</p></article>
+<article><h3>Education</h3><p><strong>Bachelor of Applied Science</strong><br>Gulf Coast State College, 2021. Graduated Magna Cum Laude.</p><p><strong>Associates of Arts, General Studies</strong><br>Northwest Florida State College, 2019.</p><p>Prior career in nursing, 20+ years.</p></article>
+</div></section>
+<section id="sql" class="demo"><p class="eyebrow">Portfolio project</p><h2>Support ticket SQL demo</h2>
+<p>Choose a support question to see the SQL and its verified SQLite results. The tickets are fictional.</p>
+<div class="controls"><label for="scenario">Support question</label><select id="scenario"></select><button id="run" class="primary" type="button">Show results</button></div>
+<pre><code id="query"></code></pre>
+<p id="status" role="status"></p>
+<div class="table-wrap" id="results" hidden tabindex="0" role="region" aria-label="SQL query results"><table><caption class="skip-caption">SQL query results</caption><thead></thead><tbody></tbody></table></div>
+<noscript><p>Enable JavaScript to explore the SQL examples.</p></noscript>
+</section>
+</div>
+</main>
+<footer class="wrap footer"><span>Kim Lee</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
