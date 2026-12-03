@@ -1,7 +1,7 @@
 
 # Kim Lee | Interactive Résumé
 
-[View the live résumé][https://kdlee7.github.io/interactive-resume/]
+View the live résumé: https://kdlee7.github.io/interactive-resume/
 
 I customized this résumé site in VS Code to showcase my application support experience and demonstrate my HTML, CSS, JavaScript, and SQL skills.
 
