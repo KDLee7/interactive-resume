@@ -1,16 +1,23 @@
-# Kim Lee résumé website
 
-Extract the ZIP, open the `kim-lee-resume` folder in VS Code, and double-click `index.html` in File Explorer to view it in your browser. Refresh the browser after saving a change.
+# Kim Lee | Interactive Résumé
 
-| File | What to edit |
-| --- | --- |
-| index.html | Résumé text, experience, skills, and education |
-| styles.css | Colors, typography, spacing, and print layout |
-| app.js | SQL demo interactions and print behavior |
-| support_queries.sql | Sample tickets and SQLite queries |
-| build_demo.py | Exports SQLite query results for the browser |
-| query-results.js | Generated data used by the demo |
+[View the live résumé](PASTE_YOUR_GITHUB_PAGES_URL_HERE)
 
-To practice SQL, change a query under a `-- demo:` line. Keep one SELECT per demo. In the VS Code terminal, run `py build_demo.py` on Windows or `python3 build_demo.py` on macOS or Linux, then refresh the page. Python is only needed to regenerate results. The page displays precomputed SQLite output and opens offline.
+I customized this résumé site in VS Code to showcase my application support experience and demonstrate my HTML, CSS, JavaScript, and SQL skills.
 
-Review the résumé wording and add a contact link you want to share before publishing. Select **Print résumé** to print or save a PDF through your browser.
+## Try the SQL demo
+
+Scroll to **Support ticket SQL demo**, select **Oldest open tickets**, and click **Show results**. The demo displays the SQL query and four matching fictional support tickets, sorted oldest first. The results were generated with SQLite and saved for the site to display.
+
+## What I changed
+
+I started with an AI-generated starter site and made these updates:
+
+- Revised the HTML to reflect my work at DAS Health, including the monthly billing training sessions I led for clients.
+- Used Chrome DevTools to inspect the skills cards, fix an invalid CSS margin value, and verify the updated spacing.
+- Modified a SQL query to show open access tickets and added a new query for open tickets across all categories.
+- Updated the JavaScript to show the selected scenario’s name and tested the message with one row and multiple rows.
+
+## Run it locally
+
+Open `index.html` in a browser. If you edit `support_queries.sql`, run `python build_demo.py` from the project folder to regenerate `query-results.js`, then refresh the page.
